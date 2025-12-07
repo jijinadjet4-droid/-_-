@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>يد العون — الصفحة الرئيسية</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+    html, body { font-family: 'Cairo', sans-serif; }
+
+    .hero-bg {
+      background: linear-gradient(270deg, #fbbf24, #3b82f6, #10b981, #f59e0b);
+      background-size: 800% 800%;
+      animation: gradientBG 15s ease infinite;
+    }
+    @keyframes gradientBG {
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+    .card-hover:hover { transform: translateY(-10px); box-shadow: 0 15px 25px rgba(0,0,0,0.2); background: linear-gradient(135deg, #fef3c7, #fcd34d); transition: all 0.4s ease;}
+    .img-hover:hover { transform: scale(1.05); transition: transform 0.5s ease;}
+    .btn-hover:hover { transform: scale(1.05); box-shadow: 0 5px 15px rgba(0,0,0,0.2); transition: all 0.3s ease;}
+    .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.7s ease-out;}
+    .fade-in.visible { opacity: 1; transform: translateY(0);}
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- Header -->
+<header class="bg-white shadow sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      
+      <!-- شعار الموقع -->
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="d:\my phone\Camera\bdb5e03d0356fc442975332054a73bde.jpg" alt="يد العون" class="h-12 w-12 object-contain">
+        <span class="text-lg font-bold text-blue-700">يد العون</span>
+      </a>
+
+      <!-- قائمة الروابط (كمبيوتر) -->
+      <nav class="hidden md:flex items-center gap-6">
+        <a href="opin5.html" class="hover:text-blue-600 font-medium">الرئيسية</a>
+        <a href="about.html
+" class="hover:text-blue-600 font-medium">من نحن</a>
+        <a href="associations.html" class="hover:text-blue-600 font-medium">الجمعيات</a>
+        <a href="needs.html" class="hover:text-blue-600 font-medium">الاحتياجات</a>
+        <a href="تواصل معنا .html" class="hover:text-blue-600 font-medium">تواصل معنا</a>
+      </nav>
+
+      <!-- الأزرار (كمبيوتر + الجوال) -->
+      <div class="flex items-center gap-3">
+        <a href="register-association.html" class="px-4 py-2 bg-green-600 hover:bg-green-700 text-white font-semibold rounded-lg shadow transition-all duration-300">إنشاء حساب جمعية</a>
+      
+        <button id="menuBtn" class="md:hidden text-2xl p-1 focus:outline-none">☰</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- قائمة الجوال -->
+  <div id="mobileMenu" class="hidden md:hidden border-t bg-white">
+    <nav class="px-4 py-3 flex flex-col gap-2">
+      <a href="opin5.html" class="py-2">الرئيسية</a>
+      <a href="من نحن.html" class="hover:text-blue-600 font-medium">من نحن</a>
+
+      <a href="associations.html" class="block py-2">الجمعيات</a>
+      <a href="needs.html" class="block py-2">الاحتياجات</a>
+      <a href="تواصل معنا.html" class="py-2">تواصل معنا</a>
+      <div class="pt-2 border-t mt-2">
+      
+        <a href="register-association.html" class="block py-2 bg-green-600 text-white text-center rounded">إنشاء حساب جمعية</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- سكربت قائمة الجوال -->
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+</script>
+
+<!-- Hero -->
+<!-- Hero -->
+<section id="home" class="relative w-full h-screen hero-bg flex items-center overflow-hidden">
+  <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+  <div class="relative max-w-7xl mx-auto px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between h-full gap-8">
+
+    <!-- Left Image -->
+    <div class="w-full lg:w-1/2 h-80 lg:h-full flex items-center justify-center fade-in-left">
+      <img src="https://www.echoroukonline.com/wp-content/uploads/2021/03/%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D9%83%D8%A7%D9%81%D9%84-%D8%A7%D9%84%D9%8A%D8%AA%D9%8A%D9%85.jpg" alt="تبرعات" class="h-full w-full object-cover rounded-xl img-hover shadow-lg">
+    </div>
+
+    <!-- Right Text & Button -->
+    <div class="w-full lg:w-1/2 text-center lg:text-right flex flex-col justify-center gap-6 fade-in-right">
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight">
+        معًا نمدّ يد العون لمن يحتاج
+      </h1>
+      <p class="text-lg sm:text-xl md:text-2xl text-white/90 mt-2">
+        منصة احترافية تربط المتبرعين بالجمعيات، لتسهيل التبرعات ومتابعتها بأمان وشفافية.
+      </p>
+      <a href="#needs" class="mt-6 px-10 py-4 bg-orange-500 hover:bg-orange-600 text-white text-xl font-semibold rounded-lg shadow-lg btn-hover transition-all duration-300">
+        تبرع الآن
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- إضافة CSS جديد لتأثيرات الدخول -->
+<style>
+  .fade-in-left, .fade-in-right {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s ease-out;
+  }
+  .fade-in-left.visible { opacity: 1; transform: translateX(0); }
+  .fade-in-right.visible { opacity: 1; transform: translateX(0); }
+</style>
+
+
+
+<script>
+  const faders = document.querySelectorAll('.fade-in');
+  window.addEventListener('scroll', () => {
+    faders.forEach(fader => {
+      const top = fader.getBoundingClientRect().top;
+      if(top < window.innerHeight - 100) fader.classList.add('visible');
+    });
+  });
+  
+  const heroLeft = document.querySelector('.fade-in-left');
+  const heroRight = document.querySelector('.fade-in-right');
+
+  window.addEventListener('load', () => {
+    setTimeout(() => heroLeft.classList.add('visible'), 300);
+    setTimeout(() => heroRight.classList.add('visible'), 600);
+  });
+
+
+</script>
+
+</body>
+</html>

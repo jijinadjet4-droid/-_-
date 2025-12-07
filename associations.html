@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>جمعياتنا — يد العون</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+    body { font-family: 'Cairo', sans-serif; }
+
+    /* تأثير fade-in */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* تأثير hover على البطاقة */
+    .association-card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 min-h-screen p-6">
+
+  <div class="max-w-7xl mx-auto">
+
+    <!-- خانة البحث -->
+    <div class="mb-6">
+      <input id="searchInput" type="text" placeholder="ابحث عن جمعية..." 
+             class="w-full p-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300">
+    </div>
+
+    <!-- قائمة الجمعيات -->
+    <div id="associationsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <div class="bg-white rounded-xl shadow p-4 association-card fade-in">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.2XeQvdV2XM9gSiwg5iZC5wHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" 
+             class="w-24 h-24 mx-auto rounded-full mb-3">
+        <h3 class="text-center font-semibold text-lg">جمعية الرحمة</h3>
+        <p class="text-center text-gray-500 text-sm">ولاية بسكرة</p>
+        <p class="text-center text-gray-400 text-sm mt-2">دعم الأطفال الأيتام والعائلات الفقيرة</p>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-4 association-card fade-in">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.9MC0bZM-77iU0J3-etuQwwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" 
+             class="w-24 h-24 mx-auto rounded-full mb-3">
+        <h3 class="text-center font-semibold text-lg">جمعية النور</h3>
+        <p class="text-center text-gray-500 text-sm">ولاية البيض</p>
+        <p class="text-center text-gray-400 text-sm mt-2">توفير المعدات المدرسية للأطفال</p>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-4 association-card fade-in">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.BB21MtLikMyfIRaEO-_wAQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" 
+             class="w-24 h-24 mx-auto rounded-full mb-3">
+        <h3 class="text-center font-semibold text-lg">جمعية الشفاء</h3>
+        <p class="text-center text-gray-500 text-sm">ولاية سطيف</p>
+        <p class="text-center text-gray-400 text-sm mt-2">تقديم المساعدات الطبية والدوائية</p>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-4 association-card fade-in">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.co5J2rQBgZUiFDpaVCHVYgHaHY?rs=1&pid=ImgDetMain&o=7&rm=3" 
+             class="w-24 h-24 mx-auto rounded-full mb-3">
+        <h3 class="text-center font-semibold text-lg">جمعية البناء</h3>
+        <p class="text-center text-gray-500 text-sm">ولاية الجلفة</p>
+        <p class="text-center text-gray-400 text-sm mt-2">إعادة بناء المساكن المتضررة</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- سكربت البحث + تأثير fade-in -->
+  <script>
+    const searchInput = document.getElementById('searchInput');
+    const cards = document.querySelectorAll('.association-card');
+
+    // البحث
+    searchInput.addEventListener('input', () => {
+      const query = searchInput.value.toLowerCase();
+      cards.forEach(card => {
+        const name = card.querySelector('h3').textContent.toLowerCase();
+        if(name.includes(query)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+
+    // تأثير fade-in عند تحميل الصفحة
+    const fadeCards = document.querySelectorAll('.fade-in');
+    window.addEventListener('load', () => {
+      fadeCards.forEach((card, index) => {
+        setTimeout(() => card.classList.add('visible'), index * 150);
+      });
+    });
+  </script>
+
+</body>
+</html>
+

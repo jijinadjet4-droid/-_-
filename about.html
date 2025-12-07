@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>من نحن — يد العون</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+    }
+
+    /* تأثير دخول */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.7s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50">
+
+  <!-- هيدر بسيط -->
+  <header class="bg-white shadow p-4">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      
+      <a href="opin5.html" class="text-blue-600 hover:text-blue-800">الرجوع للصفحة الرئيسية</a>
+    </div>
+  </header>
+
+  <!-- هيرو جديد بصورة كبيرة -->
+  <section class="relative fade-in">
+    <img src="d:\my phone\Camera\2b5721beb79378536a6b7ac64366cbf2.jpg" class="w-full h-[380px] object-cover">
+    <div class="absolute inset-0 bg-blue-900 bg-opacity-50 flex items-center justify-center">
+      <div class="text-center text-white px-6">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">تعرف على منصة يد العون</h2>
+        <p class="text-lg md:text-xl text-blue-100">
+          منصة جزائرية مبتكرة تربط المتبرعين بالجمعيات بكل شفافية وسهولة.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- من نحن -->
+  <section class="max-w-6xl mx-auto px-6 py-16 fade-in">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      
+      <!-- نص -->
+      <div>
+        <h3 class="text-3xl font-bold text-blue-800 mb-6">من نحن؟</h3>
+        <p class="text-gray-700 leading-8 text-lg">
+          نحن فريق شاب نهدف إلى تطوير منصة رقمية موثوقة تجمع بين المتبرعين والجمعيات 
+          المعتمدة عبر واجهة بسيطة وسهلة الاستخدام. نسعى لتسهيل عملية التبرع وضمان وصول 
+          المساعدات لمستحقيها بسرعة وشفافية.
+        </p>
+      </div>
+
+      <!-- صورة صغيرة -->
+      <img src="d:\my phone\Camera\8b09736c88f25fb4724115f5c0e6dbab.jpg" class="rounded-xl shadow-lg">
+    </div>
+  </section>
+
+  <!-- رؤيتنا -->
+  <section class="bg-white py-16 fade-in">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      
+      <img src="d:\my phone\Camera\2b5721beb79378536a6b7ac64366cbf2.jpg" class="rounded-xl shadow-lg">
+
+      <div>
+        <h3 class="text-3xl font-bold text-blue-800 mb-4">رؤيتنا</h3>
+        <p class="text-gray-700 leading-8 text-lg">
+          أن نصبح أكبر منصة رقمية للعمل الخيري في الجزائر، نستخدم التكنولوجيا 
+          لتعزيز الشفافية وربط المتبرعين بكل أشكال المساعدات الإنسانية.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- قيمنا -->
+  <section class="max-w-6xl mx-auto px-6 py-16 fade-in">
+    <h3 class="text-3xl font-bold text-blue-800 mb-8 text-center">قيمنا</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition">
+        <h4 class="text-xl font-semibold text-blue-700 mb-3">الشفافية</h4>
+        <p class="text-gray-600">نضمن وضوح جميع العمليات وجعل التبرع واضحًا ومباشرًا.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition">
+        <h4 class="text-xl font-semibold text-blue-700 mb-3">المصداقية</h4>
+        <p class="text-gray-600">نراجع الجمعيات والملفات قبل نشرها لضمان المصداقية.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition">
+        <h4 class="text-xl font-semibold text-blue-700 mb-3">المساندة</h4>
+        <p class="text-gray-600">نسعى لتسهيل السبل لمساعدة المحتاجين بأسرع الطرق.</p>
+      </div>
+
+    </div>
+  </section>
+
+  
+  <!-- تذييل -->
+  <footer class="bg-blue-900 text-white text-center py-6 mt-10">
+    <p>© 2025 منصة يد العون — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script>
+    window.addEventListener("load", () => {
+      document.querySelectorAll(".fade-in").forEach((el, i) => {
+        setTimeout(() => el.classList.add("visible"), i * 200);
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>صفحة التبرع — يد العون</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+    body { font-family: 'Cairo', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-6">
+
+  <div class="bg-white rounded-2xl shadow-xl w-full max-w-lg p-8">
+
+    <!-- عنوان الحاجة -->
+    <h1 id="needTitle" class="text-3xl font-bold text-center text-blue-700 mb-4">
+      تحميل...
+    </h1>
+
+    <!-- صورة الحاجة -->
+    <div class="mb-6">
+      <img id="needImage" src="" alt="الحاجة" class="w-full h-48 object-cover rounded-xl shadow">
+    </div>
+
+    <!-- وصف الحاجة -->
+    <p id="needDesc" class="text-gray-600 mb-6 text-center">
+      ...
+    </p>
+
+    <!-- نموذج التبرع -->
+    <form class="space-y-4">
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">الاسم الكامل</label>
+        <input type="text" placeholder="اسمك" class="w-full border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">البريد الإلكتروني</label>
+        <input type="email" placeholder="example@gmail.com" class="w-full border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">رقم الهاتف</label>
+        <input type="text" placeholder="06xxxxxxxx" class="w-full border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">المبلغ المراد التبرع به</label>
+        <input type="number" placeholder="مثلاً: 5000 دج" class="w-full border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <div>
+        <label class="block text-gray-700 font-medium mb-1">طريقة الدفع</label>
+        <select class="w-full border p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+          <option>اختر طريقة الدفع</option>
+          <option>بطاقة بنكية</option>
+          <option>بايبال</option>
+          <option>تحويل بنكي</option>
+        </select>
+      </div>
+
+      <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white py-3 rounded-xl font-semibold text-lg shadow-lg transition">
+        تأكيد التبرع
+      </button>
+    </form>
+
+    <p class="text-center text-sm text-gray-600 mt-5">
+      العودة إلى <a href="needs.html" class="text-blue-600 font-semibold hover:underline">الاحتياجات</a>
+    </p>
+
+  </div>
+
+  <!-- JavaScript لتغيير البيانات حسب الحاجة -->
+  <script>
+    const needsData = {
+      "1": {
+        title: "كفالة طفل — عائلة فقيرة",
+        image: "d:\\my phone\\Camera\\322a88af3a3270fc41f6011abcf1a5fb.jpg",
+        desc: "جمعية الرحمة — ولاية بسكرة. دعم الأطفال الأيتام والعائلات الفقيرة."
+      },
+      "2": {
+        title: "معدات مدرسية للأطفال",
+        image: "d:\\my phone\\bluetooth\\2022_9_18_13_42_32_228.jpg",
+        desc: "جمعية النور — ولاية البيض. توفير المعدات المدرسية للأطفال."
+      },
+      "3": {
+        title: "شراء أدوية للمستشفى المحلي",
+        image: "https://i.ytimg.com/vi/eAemEeG0sDk/maxresdefault.jpg",
+        desc: "جمعية الشفاء — ولاية سطيف. توفير الأدوية للمستشفى المحلي."
+      },
+      "4": {
+        title: "إعادة بناء منزل متضرر",
+        image: "https://tse4.mm.bing.net/th/id/OIP.0KW3soYmdpanEWwG79ZlHQAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+        desc: "جمعية البناء — ولاية الجلفة. إعادة بناء المساكن المتضررة."
+      }
+    };
+
+    // الحصول على رقم الحاجة من الرابط
+    const urlParams = new URLSearchParams(window.location.search);
+    const needId = urlParams.get('need') || "1"; // القيمة الافتراضية 1
+    const need = needsData[needId];
+
+    // تحديث الصفحة
+    document.getElementById("needTitle").textContent = need.title;
+    document.getElementById("needImage").src = need.image;
+    document.getElementById("needDesc").textContent = need.desc;
+  </script>
+
+</body>
+</html>

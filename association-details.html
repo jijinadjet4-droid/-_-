@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تفاصيل الجمعية — يد العون</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+    body { font-family: 'Cairo', sans-serif; }
+    .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+    .btn-hover:hover { transform: scale(1.05); transition: 0.3s; }
+  </style>
+</head>
+<body class="bg-gray-100 min-h-screen p-6">
+
+  <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow p-6 fade-in">
+
+    <!-- اسم الجمعية -->
+    <h1 class="text-3xl font-bold text-blue-700 text-center mb-4">جمعية الرحمة</h1>
+
+    <!-- صورة الجمعية -->
+    <img src="https://tse3.mm.bing.net/th/id/OIP.2XeQvdV2XM9gSiwg5iZC5wHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" 
+         alt="جمعية الرحمة" class="w-48 h-48 mx-auto rounded-full mb-4 object-cover">
+
+    <!-- معلومات الجمعية -->
+    <p class="text-gray-600 text-center mb-4">
+      ولاية بسكرة — تعمل على دعم الأطفال الأيتام والعائلات الفقيرة. الجمعية تقدم مشاريع متعددة وتحتاج لدعمكم.
+    </p>
+
+    <!-- مشاريع الجمعية -->
+    <h2 class="text-xl font-semibold text-blue-700 mb-2">المشاريع الحالية</h2>
+    <ul class="list-disc list-inside mb-4 text-gray-700">
+      <li>كفالة الأطفال الأيتام</li>
+      <li>توفير الملابس والأغذية للعائلات المحتاجة</li>
+      <li>مشاريع تعليمية للأطفال</li>
+    </ul>
+
+    <!-- زر التبرع -->
+    <div class="text-center mt-6">
+      <a href="/donate?association=1" class="inline-block bg-green-600 text-white px-6 py-3 rounded-xl font-semibold btn-hover">
+        تبرع الآن
+      </a>
+    </div>
+
+  </div>
+
+  <script>
+    // تأثير fade-in عند تحميل الصفحة
+    window.addEventListener('load', () => {
+      document.querySelector('.fade-in').classList.add('visible');
+    });
+  </script>
+
+</body>
+</html>

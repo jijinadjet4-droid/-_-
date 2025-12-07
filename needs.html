@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الاحتياجات — يد العون</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+    body { font-family: 'Cairo', sans-serif; }
+
+    /* تأثير fade-in */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* تأثير hover على البطاقة */
+    .need-card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 min-h-screen p-6">
+
+  <div class="max-w-7xl mx-auto">
+
+    <!-- خانة البحث -->
+    <div class="mb-6">
+      <input id="searchInput" type="text" placeholder="ابحث عن حاجة..." 
+             class="w-full p-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300">
+    </div>
+
+    <!-- قائمة الاحتياجات -->
+    <div id="needsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <!-- بطاقة نموذجية -->
+      <div class="bg-white rounded-xl shadow p-4 need-card fade-in">
+        <img src="d:\my phone\Camera\322a88af3a3270fc41f6011abcf1a5fb.jpg" 
+             class="h-40 w-full object-cover rounded-xl mb-3">
+        <h3 class="text-center font-semibold text-lg">كفالة طفل — عائلة فقيرة</h3>
+        <p class="text-center text-gray-500 text-sm">جمعية الرحمة — ولاية بسكرة</p>
+        <div class="mt-3">
+          <div class="w-full bg-gray-200 h-3 rounded-full">
+            <div class="bg-orange-500 h-3 rounded-full" style="width:42%"></div>
+          </div>
+          <div class="flex items-center justify-between text-sm text-gray-600 mt-2">
+            <span>169,000 دج</span>
+            <span class="text-gray-400">مطلوب 400,000 دج</span>
+          </div>
+        </div>
+        <div class="mt-4 flex gap-2">
+          <a href="donate.html?need=1"  class="flex-1 text-center bg-blue-600 text-white py-2 rounded-lg">تبرع الآن</a>
+
+          <a href="/needs/1" class="flex-1 text-center border border-gray-200 py-2 rounded-lg">التفاصيل</a>
+        </div>
+      </div>
+
+      <!-- بطاقة ثانية -->
+      <div class="bg-white rounded-xl shadow p-4 need-card fade-in">
+        <img src="d:\my phone\bluetooth\2022_9_18_13_42_32_228.jpg" 
+             class="h-40 w-full object-cover rounded-xl mb-3">
+        <h3 class="text-center font-semibold text-lg">معدات مدرسية للأطفال</h3>
+        <p class="text-center text-gray-500 text-sm">جمعية النور — ولاية البيض</p>
+        <div class="mt-3">
+          <div class="w-full bg-gray-200 h-3 rounded-full">
+            <div class="bg-orange-500 h-3 rounded-full" style="width:65%"></div>
+          </div>
+          <div class="flex items-center justify-between text-sm text-gray-600 mt-2">
+            <span>97,500 دج</span>
+            <span class="text-gray-400">مطلوب 150,000 دج</span>
+          </div>
+        </div>
+        <div class="mt-4 flex gap-2">
+          <a href="donate.html?need=2" class="flex-1 text-center bg-blue-600 text-white py-2 rounded-lg btn-hover">تبرع الآن</a>
+          <a href="/needs/2" class="flex-1 text-center border border-gray-200 py-2 rounded-lg">التفاصيل</a>
+        </div>
+      </div>
+
+      <!-- بطاقة ثالثة -->
+      <div class="bg-white rounded-xl shadow p-4 need-card fade-in">
+        <img src="https://i.ytimg.com/vi/eAemEeG0sDk/maxresdefault.jpg" 
+             class="h-40 w-full object-cover rounded-xl mb-3">
+        <h3 class="text-center font-semibold text-lg">شراء أدوية للمستشفى المحلي</h3>
+        <p class="text-center text-gray-500 text-sm">جمعية الشفاء — ولاية سطيف</p>
+        <div class="mt-3">
+          <div class="w-full bg-gray-200 h-3 rounded-full">
+            <div class="bg-orange-500 h-3 rounded-full" style="width:30%"></div>
+          </div>
+          <div class="flex items-center justify-between text-sm text-gray-600 mt-2">
+            <span>60,000 دج</span>
+            <span class="text-gray-400">مطلوب 200,000 دج</span>
+          </div>
+        </div>
+        <div class="mt-4 flex gap-2">
+       <a href="donate.html?need=3" class="flex-1 text-center bg-blue-600 text-white py-2 rounded-lg btn-hover">تبرع الآن</a>
+          <a href="/needs/3" class="flex-1 text-center border border-gray-200 py-2 rounded-lg">التفاصيل</a>
+        </div>
+      </div>
+
+      <!-- بطاقة رابعة -->
+      <div class="bg-white rounded-xl shadow p-4 need-card fade-in">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.0KW3soYmdpanEWwG79ZlHQAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" class="h-40 w-full object-cover img-hover" 
+             class="h-40 w-full object-cover rounded-xl mb-3">
+        <h3 class="text-center font-semibold text-lg">إعادة بناء منزل متضرر</h3>
+        <p class="text-center text-gray-500 text-sm">جمعية البناء — ولاية الجلفة</p>
+        <div class="mt-3">
+          <div class="w-full bg-gray-200 h-3 rounded-full">
+            <div class="bg-orange-500 h-3 rounded-full" style="width:15%"></div>
+          </div>
+          <div class="flex items-center justify-between text-sm text-gray-600 mt-2">
+            <span>75,000 دج</span>
+            <span class="text-gray-400">مطلوب 500,000 دج</span>
+          </div>
+        </div>
+        <div class="mt-4 flex gap-2">
+          <a href="donate.html?need=4" class="flex-1 text-center bg-blue-600 text-white py-2 rounded-lg btn-hover">تبرع الآن</a>
+          <a href="/needs/4" class="flex-1 text-center border border-gray-200 py-2 rounded-lg">التفاصيل</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- سكربت البحث + تأثير fade-in -->
+  <script>
+    const searchInput = document.getElementById('searchInput');
+    const needCards = document.querySelectorAll('.need-card');
+
+    // البحث
+    searchInput.addEventListener('input', () => {
+      const query = searchInput.value.toLowerCase();
+      needCards.forEach(card => {
+        const name = card.querySelector('h3').textContent.toLowerCase();
+        if(name.includes(query)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+
+    // تأثير fade-in عند تحميل الصفحة
+    window.addEventListener('load', () => {
+      needCards.forEach((card, index) => {
+        setTimeout(() => card.classList.add('visible'), index * 150);
+      });
+    });
+  </script>
+
+</body>
+</html>
+
